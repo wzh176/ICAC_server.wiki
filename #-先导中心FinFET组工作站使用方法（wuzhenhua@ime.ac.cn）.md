@@ -1,4 +1,4 @@
-# 先导中心FinFET组工作站使用方法（wuzhenhua@ime.ac.cn）
+
 
 服务器基硬件本配置2680V4处理器, 2CPU28core; 256G内存。
  
