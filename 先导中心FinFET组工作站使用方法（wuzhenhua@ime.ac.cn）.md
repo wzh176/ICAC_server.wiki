@@ -255,7 +255,7 @@ VASP是一款在学术界和工业界应用非常广泛且成熟的商业软件�
 及tutorial
 `/PUB/tutorial/nanodcal_example`
 
-## 常用软件使用（四） NEMO5 开源NEGF程序，编译安装遇到问题有待解决，暂时无法使用）
+## 常用软件使用（四） NEMO5 开源NEGF程序 (功能强大请参考/PUB中manual及tutorial)
 ## 常用软件使用（五） Shred (1D/2D 泊松薛定谔方程求解程序)  
 ## 常用软件使用（五） Global Tcad Solution
 
