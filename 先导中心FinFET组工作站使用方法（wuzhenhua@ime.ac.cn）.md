@@ -10,7 +10,7 @@ Linux server.cluster 3.10.0-229.el7.x86_64 #1 SMP Fri Mar 6 11:36:42 UTC 2015 x8
 
 `$ cat /etc/centos-release` 
 
-CentOS Linux release 7.1.1503 (Core) 
+CentOS Linux release 7.3.1611 (Core) 
 
 应用软件安装情况下面会提到，并会不断更新，如有需要请联系管理员
  
