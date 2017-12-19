@@ -94,8 +94,10 @@ CentOS Linux release 7.3.1611 (Core)
 
 -------------------------------------------------------------------------
 `### define the path of intel compilers and MKL libs `
+
 `source /opt/intel/compilers_and_libraries_2017.1.132/linux/bin/compilervars.sh intel64`
 `source /opt/intel/compilers_and_libraries_2017.1.132/linux/mkl/bin/mklvars.sh intel64`
+
 --------------------------------------------------------------------------
 
 （3） 编译器
