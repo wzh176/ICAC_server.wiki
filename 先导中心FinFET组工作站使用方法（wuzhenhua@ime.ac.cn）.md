@@ -6,11 +6,11 @@
 
 `uname -a `
 
-`Linux server.cluster 3.10.0-229.el7.x86_64 #1 SMP Fri Mar 6 11:36:42 UTC 2015 x86_64 x86_64 x86_64 GNU/Linux`
+Linux server.cluster 3.10.0-229.el7.x86_64 #1 SMP Fri Mar 6 11:36:42 UTC 2015 x86_64 x86_64 x86_64 GNU/Linux
 
 `cat /etc/centos-release` 
 
-`CentOS Linux release 7.1.1503 (Core) `
+CentOS Linux release 7.1.1503 (Core) 
 
 应用软件安装情况下面会提到，并会不断更新，如有需要请联系管理员
  
@@ -52,7 +52,7 @@
 你需要将任务的源码以及所需的输入文件上传至服务器。
 注意，通常情况下，由于系统环境不同，服务器不能直接运行从本地上传的可执行文件，因此编译的工作必须在服务器上重新执行一次。
 
-用户为Linux系统 
+1. 用户为Linux系统 
 
 启动一个新的终端,在新终端下使用scp命令来远程复制文件或文件夹。代码中‘$’是Shell提示符，使用时无需输入，此后不再说明。
 复制文件（将本地文件复制到你的Home文件夹下，需要输入你的登录密码，username为用户名。）
@@ -93,13 +93,9 @@
      只需简单环境变量设置： 用文本编辑器编辑个人目录中.bashrc，将如下代码加入该文件
 
 -------------------------------------------------------------------------
-
 `### define the path of intel compilers and MKL libs `
-
-`source /opt/intel/compilers_and_libraries_2016.3.210/linux/bin/compilervars.sh intel64`
-
-`source /opt/intel/compilers_and_libraries_2016.3.210/linux/mkl/bin/mklvars.sh intel64`
-
+`source /opt/intel/compilers_and_libraries_2017.1.132/linux/bin/compilervars.sh intel64`
+`source /opt/intel/compilers_and_libraries_2017.1.132/linux/mkl/bin/mklvars.sh intel64`
 --------------------------------------------------------------------------
 
 （3） 编译器
@@ -112,8 +108,8 @@
 
      直接编译单个源程序：ifort -o p.exe main.f90 （其中p.exe为编译结果）
 
-     编译多个复杂程序(需要一定时间学习)：第一步：撰写Makefile
- 
+     编译多个复杂程序(需要一定时间学习)：
+                      第一步：撰写Makefile
                       第二步：make
 
 
