@@ -79,7 +79,12 @@ CentOS Linux release 7.3.1611 (Core)
 用户为Windows操作系统
 
 使用ftp软件在个人电脑和服务器之间传输文件，推荐使用xmanager,flashFXP,fileZilla等软件
- 
+
+--------------------------------------------------------------------------------
+关于Windows系统下的远程登录，和文件传输，建议使用xmanager套件中的xshell软件，集成了远程连接和文件传输功能
+下载地址：链接: https://pan.baidu.com/s/1drbKeE 密码: naf6
+--------------------------------------------------------------------------------
+
 ## 配置运行环境
 将源码编译成可执行文件
 使用C/C++等语言编写的程序时，需要在服务器上对源码进行编译，尽量不要在本地编译，否则你的程序可能因为库版本不一致而导致无法运行。 
@@ -112,7 +117,6 @@ CentOS Linux release 7.3.1611 (Core)
      编译多个复杂程序(需要一定时间学习)：
                       第一步：撰写Makefile
                       第二步：make
-
 
 
 ## 作业提交和任务管理 
@@ -258,15 +262,14 @@ VASP是一款在学术界和工业界应用非常广泛且成熟的商业软件�
 
 ## 常用软件使用（三） NanoDcal (DFT+NEGF计算程序)
 目前已安装r20170601并行版
-请参考软件manual
-`/PUB/document/Nanodcal_manual`
-及tutorial
-`/PUB/tutorial/nanodcal_example`
+请参考软件manual及tutorial
+ 
 
-## 常用软件使用（四） NEMO5 开源NEGF程序 (功能强大请参考/PUB中manual及tutorial)
+## 常用软件使用（四） NEMO5 开源NEGF程序 (功能强大请，参考manual及tutorial)
+
 ## 常用软件使用（五） Shred (1D/2D 泊松薛定谔方程求解程序)  
-## 常用软件使用（五） Global Tcad Solution
 
+## 常用软件使用（五） Global Tcad Solution
  
 待完善。。。
 
