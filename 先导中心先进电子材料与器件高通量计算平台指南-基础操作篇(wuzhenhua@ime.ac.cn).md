@@ -1,8 +1,21 @@
 计算平台基硬件本配置主节点 (Intel 2680V4处理器, 2CPU28core; 256G内存) X 1.
 计算节点 (Intel 6140  处理器, 2CPU36core; 192G内存) X 5.
  
-![](https://note.youdao.com/yws/res/3748/WEBRESOURCE51a64b3f084c08d6acbc330e1580bbba)
+hostname    IP (static)	         MAC	            cores
 
+server	  10.20.91.243	6c:92:bf:1b:92:4c	      28
+
+node01    10.20.91.21	50:af:73:29:1d:db	      36
+
+node02	  10.20.91.22	50:af:73:29:1d:a1	      36
+
+node03	  10.20.91.23	50:af:73:29:1d:9b	      36
+
+node04    10.20.91.24	50:af:73:29:1d:c1	      36
+ 
+node05	  10.20.91.25	50:af:73:29:1e:07	      36
+
+ 
 系统环境为
 
 `$ uname -a `
