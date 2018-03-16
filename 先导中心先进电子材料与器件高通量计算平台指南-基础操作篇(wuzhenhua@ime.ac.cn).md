@@ -1,7 +1,7 @@
 计算平台基硬件本配置主节点 (Intel 2680V4处理器, 2CPU28core; 256G内存) X 1.
 计算节点 (Intel 6140  处理器, 2CPU36core; 192G内存) X 5.
  
-
+![](https://note.youdao.com/yws/res/3748/WEBRESOURCE51a64b3f084c08d6acbc330e1580bbba)
 
 系统环境为
 
