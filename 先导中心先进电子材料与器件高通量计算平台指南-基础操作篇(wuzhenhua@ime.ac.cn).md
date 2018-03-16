@@ -104,6 +104,7 @@ _下载地址：链接: https://pan.baidu.com/s/1drbKeE 密码: naf6_
 `### define the path of intel compilers and MKL libs `
 
 `source /opt/intel/compilers_and_libraries_2017.1.132/linux/bin/compilervars.sh intel64`
+
 `source /opt/intel/compilers_and_libraries_2017.1.132/linux/mkl/bin/mklvars.sh intel64`
 
 --------------------------------------------------------------------------
@@ -250,7 +251,9 @@ VASP是一款在学术界和工业界应用非常广泛且成熟的商业软件�
 -------------------------------------------------------------------------
 
   `!!! settings for vasp5.3.3 and vasp5.4.1`
+
   `export PATH=/usr/local/vasp5.3.3:$PATH`
+
   `export PATH=/usr/local/vasp5.4.1:$PATH`
 
 -------------------------------------------------------------------------
@@ -261,9 +264,13 @@ VASP是一款在学术界和工业界应用非常广泛且成熟的商业软件�
 -------------------------------------------------------------------------
 
    `#PBS -l nodes=1:ppn=8`
+
    `#PBS -q batch`
+
    `#PBS -j oe`
+
    `cd $PBS_O_WORKDIR`
+
    `mpirun vasp`
 
 -------------------------------------------------------------------------
@@ -276,9 +283,13 @@ VASP是一款在学术界和工业界应用非常广泛且成熟的商业软件�
 -------------------------------------------------------------------------
 
 `### settings for nanodcal`
+
 `export MATLABPATH=/usr/HZWsoft/nanodcal20170601/:/usr/HZWsoft/nanodcal20170601/classes/toplevel:$MATLABPATH`
+
 `### PLEASE set the environment variables and type the lines below: ##########`
+
 `export MATLABPATH=/usr/HZWsoft/mobcal/mobCalPackage:$MATLABPATH`
+
 `export MATLABPATH=/usr/HZWsoft/mobcal/mobCalPackage/MobCalfunction:$MATLABPATH`
  
 -------------------------------------------------------------------------
@@ -292,6 +303,7 @@ VASP是一款在学术界和工业界应用非常广泛且成熟的商业软件�
 -------------------------------------------------------------------------
 
 `### settings for 1D poisson-schrodinger`
+
 `export PATH=/usr/local/schred:$PATH`
 
 -------------------------------------------------------------------------
@@ -301,8 +313,11 @@ VASP是一款在学术界和工业界应用非常广泛且成熟的商业软件�
 -------------------------------------------------------------------------
 
 `### for GTS`
+
 `#export GTS=/usr/GTS_global_TCAD_solutions`
+
 `#export PATH=$GTS/GTS_Framework/release-gts-2017-03_GCCLinux_x64RHEL6_SWRast_b49:$PATH`
+
 `#source $GTS/GTS_Framework/release-gts-2017-03_GCCLinux_x64RHEL6_SWRast_b49/setup.sh`
 
 ------------------------------------------------------------------------- 
