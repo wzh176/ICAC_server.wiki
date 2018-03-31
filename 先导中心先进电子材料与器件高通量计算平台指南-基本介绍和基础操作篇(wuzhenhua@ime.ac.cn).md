@@ -314,13 +314,25 @@ VASP是一款在学术界和工业界应用非常广泛且成熟的商业软件�
 
 -------------------------------------------------------------------------
 
-### settings for nemo5
+`### settings for nemo5`
 
-export PATH=/usr/local/binaries4nodes:$PATH
+`export PATH=/usr/local/binaries4nodes:$PATH`
 
 -------------------------------------------------------------------------
 使用方法请参考manual及tutorial
-## 常用软件使用（五） Shred (1D/2D 泊松薛定谔方程求解程序)  
+
+## 常用软件使用（五） NanoTCAD vIDEs 开源TB+NEGF程序 (可与DFT计算结合，参考manual及tutorial)
+在.bashrc中指定软件路径
+
+-------------------------------------------------------------------------
+
+`### NanoTcad vIDES mod is also included in the following path`
+
+`export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/lib64/python2.7`
+
+-------------------------------------------------------------------------
+
+## 常用软件使用（六） Shred (1D/2D 泊松薛定谔方程求解程序)  
 在.bashrc中指定软件路径
 
 -------------------------------------------------------------------------
@@ -332,7 +344,7 @@ export PATH=/usr/local/binaries4nodes:$PATH
 -------------------------------------------------------------------------
 
 使用方法请参考manual及tutorial
-## 常用软件使用（五） Global Tcad Solution
+## 常用软件使用（七） Global Tcad Solution
 在.bashrc中指定软件路径
 
 -------------------------------------------------------------------------
@@ -349,7 +361,7 @@ export PATH=/usr/local/binaries4nodes:$PATH
 
 使用方法请参考manual及tutorial
 
-## VIM 编辑器
+## 其他常用辅助工具： VIM 编辑器
 为了编写脚本方便，可以直接使用服务器系统的 VIM 编辑器进行对脚本的编辑。
 
 使用
