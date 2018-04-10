@@ -245,9 +245,9 @@ _下载地址：链接: https://pan.baidu.com/s/1drbKeE 密码: naf6_
 
 `export PATH=/usr/local/MATLAB/R2016b/bin:$PATH`
 
-`alias mrun='matlab -nodesktop -nosplash -r'`
+`alias mrun='matlab11 -nodesktop -nosplash -r'`
 
-`alias m16run='matlab16 -nodesktop -nosplash -r'`
+`alias m16run='matlab -nodesktop -nosplash -r'`
 
 -------------------------------------------------------------------------
 
