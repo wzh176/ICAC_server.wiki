@@ -245,9 +245,9 @@ _下载地址：链接: https://pan.baidu.com/s/1drbKeE 密码: naf6_
 
 `export PATH=/usr/local/MATLAB/R2016b/bin:$PATH`
 
-`alias mrun='matlab11 -nodesktop -nosplash -r'`
+`alias m11run='matlab11 -nodesktop -nosplash -r'`
 
-`alias m16run='matlab -nodesktop -nosplash -r'`
+`alias mrun='matlab -nodesktop -nosplash -r'`
 
 -------------------------------------------------------------------------
 
@@ -257,6 +257,8 @@ _下载地址：链接: https://pan.baidu.com/s/1drbKeE 密码: naf6_
 
 -------------------------------------------------------------------------
 
+   `#!/bin/sh`
+
    `#PBS -l nodes=1:ppn=1`
    
    `#PBS -q batch`
@@ -265,7 +267,7 @@ _下载地址：链接: https://pan.baidu.com/s/1drbKeE 密码: naf6_
    
    `cd $PBS_O_WORKDIR`
    
-   `mrun matlab_mfilename`
+   `matlab -nodesktop -nosplash -r your_matlab_mfilename`
 
 -------------------------------------------------------------------------
 
@@ -290,7 +292,9 @@ VASP是一款在学术界和工业界应用非常广泛且成熟的商业软件�
 
 -------------------------------------------------------------------------
 
-   `#PBS -l nodes=1:ppn=8`
+   `#!/bin/sh`
+
+   `#PBS -l nodes=1:ppn=1  ##asign node and core numbers for simulations`
 
    `#PBS -q batch`
 
