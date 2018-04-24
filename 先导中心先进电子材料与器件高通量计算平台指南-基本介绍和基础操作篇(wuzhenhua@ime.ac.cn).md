@@ -157,6 +157,8 @@ _下载地址：链接: https://pan.baidu.com/s/1drbKeE 密码: naf6_
 
 （1）. 查看可用资源与计算节点状态
 
+`qsub`  提交作业
+
 `qstat`  查看作业状态
 
 `qdel 作业id`  删除id号的作业
