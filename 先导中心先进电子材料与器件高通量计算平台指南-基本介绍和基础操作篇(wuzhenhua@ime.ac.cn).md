@@ -385,6 +385,11 @@ VASP是一款在学术界和工业界应用非常广泛且成熟的商业软件�
 
 使用方法请参考manual及tutorial
 
+## 常用软件使用（八）Sentaurus
+
+毕津顺老师的TCAD课件：https://pan.baidu.com/s/14ezzTao9P8e8GtBTETOrIg 密码：omor
+
+
 ## 其他常用辅助工具： VIM 编辑器
 为了编写脚本方便，可以直接使用服务器系统的 VIM 编辑器进行对脚本的编辑。
 
