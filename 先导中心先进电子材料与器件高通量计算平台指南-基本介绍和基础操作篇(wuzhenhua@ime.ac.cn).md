@@ -124,15 +124,15 @@ _下载地址：链接: https://pan.baidu.com/s/1drbKeE 密码: naf6_
 
 （1） 文本编辑器：服务器有emacs， vi， nano， gedit等文本编辑器
 
-（2） 编译器(C/C++/Fortran)和数学库(MKL), 目前服务器已安装 Intel Parallel studio 2016 集成开发环境，
+（2） 编译器(C/C++/Fortran)和数学库(MKL), 目前服务器已安装 Intel Parallel studio 2019 集成开发环境，
      只需简单环境变量设置： 用文本编辑器编辑个人目录中.bashrc，将如下代码加入该文件
 
 -------------------------------------------------------------------------
 `### define the path of intel compilers and MKL libs `
 
-`source /opt/intel/compilers_and_libraries_2017.1.132/linux/bin/compilervars.sh intel64`
+`source /opt/intel/compilers_and_libraries_2019.0.117/linux/bin/compilervars.sh intel64`
 
-`source /opt/intel/compilers_and_libraries_2017.1.132/linux/mkl/bin/mklvars.sh intel64`
+`source /opt/intel/compilers_and_libraries_2019.0.117/linux/mkl/bin/mklvars.sh intel64`
 
 --------------------------------------------------------------------------
 
