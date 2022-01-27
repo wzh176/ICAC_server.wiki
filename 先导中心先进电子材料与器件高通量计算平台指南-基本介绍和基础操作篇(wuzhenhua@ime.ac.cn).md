@@ -390,12 +390,15 @@ VASP是一款在学术界和工业界应用非常广泛且成熟的商业软件�
 1. Sentaurus TCAD
 
 `/usr/synopsys/sentaurus/S_2021.06`
+
 2. Sentaurus Hspice
 
 `/usr/synopsys/hspice/S-2021.09`
+
 3. Sentaurus waveviewer 
 
 `/usr/synopsys/wv/S-2021.09`
+
 4. Sentaurus icwbev
 
 `/usr/synopsys/icwbev_plus/O-2018.06-SP2`
@@ -405,9 +408,11 @@ VASP是一款在学术界和工业界应用非常广泛且成熟的商业软件�
 5. cadence IC617
 
 `/opt/cadence/IC617`
+
 7. candence MMSIM
 
 `/opt/cadence/MMSIM151`
+
 8. Mentor Calibre
 
 `/opt/mentor/Calibre2015/aoi_cal_2015.2_36.27`
