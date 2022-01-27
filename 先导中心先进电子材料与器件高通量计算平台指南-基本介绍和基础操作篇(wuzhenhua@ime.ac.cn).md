@@ -384,8 +384,44 @@ VASP是一款在学术界和工业界应用非常广泛且成熟的商业软件�
 ------------------------------------------------------------------------- 
 
 使用方法请参考manual及tutorial
+ 
+## 常用软件使用（八）Sentaurus TCAD/Cadence IC617/MentorCalibre2015 集成开发环境
+安装目录如下：
+1. Sentaurus TCAD
+`/usr/synopsys/sentaurus/S_2021.06`
+2. Sentaurus Hspice
+`/usr/synopsys/hspice/S-2021.09`
+3. Sentaurus waveviewer 
+`/usr/synopsys/wv/S-2021.09`
+4. Sentaurus icwbev
+`/usr/synopsys/icwbev_plus/O-2018.06-SP2`
 
-## 常用软件使用（八）Sentaurus
+=======================================
+5. cadence IC617
+`/opt/cadence/IC617`
+7. candence MMSIM
+`/opt/cadence/MMSIM151`
+8. Mentor Calibre
+`/opt/mentor/Calibre2015/aoi_cal_2015.2_36.27`
+========================================
+例：cadence 环境变量设置和启动
+`##环境变量`
+`export CADHOME=/opt/cadence`
+`export CDS_LIC_FILE=$CADHOME/cadence_license/license.dat`
+
+`export MGC_HOME=/opt/mentor`
+`export CALIBRE_HOME=$MGC_HOME/Calibre2015/aoi_cal_2015.2_36.27`
+`export MGC_LICENSE_FILE=$MGC_HOME/license/license.dat`
+`export MGC_CALIBRE_SCHEMATIC_SERVER=server`
+`export MGC_CALIBRE_LAYOUT_SERVER=server`
+
+`#####`
+`export CDS=$CADHOME/IC617`
+`export CDSDIR=$CDS`
+`export PATH=$PATH:$CDSDIR/tools/dfII/bin:$CDSDIR/tools/plot/bin`
+`##启动`
+`virtuoso &`
+
 
 毕津顺老师的TCAD课件：https://pan.baidu.com/s/14ezzTao9P8e8GtBTETOrIg 密码：omor
 
