@@ -131,9 +131,11 @@ _下载地址：链接: https://pan.baidu.com/s/1drbKeE 密码: naf6_
 -------------------------------------------------------------------------
 `### define the path of intel compilers and MKL libs `
 
-`source /opt/intel/compilers_and_libraries_2019.0.117/linux/bin/compilervars.sh intel64`
+`source /opt/intel/compilers_and_libraries_2020.1.217/linux/bin/compilervars.sh intel64`
 
-`source /opt/intel/compilers_and_libraries_2019.0.117/linux/mkl/bin/mklvars.sh intel64`
+`source /opt/intel/compilers_and_libraries_2020.1.217/linux/mkl/bin/mklvars.sh intel64`
+
+`source /opt/intel/compilers_and_libraries_2020.1.217/linux/mpi/intel64/bin/mpivars.sh`
 
 --------------------------------------------------------------------------
 
