@@ -380,9 +380,9 @@ VASP是一款在学术界和工业界应用非常广泛且成熟的商业软件�
 
 `#export GTS=/usr/GTS_global_TCAD_solutions`
 
-`#export PATH=$GTS/GTS_Framework/release-gts-2017-03_GCCLinux_x64RHEL6_SWRast_b49:$PATH`
+`#export PATH=$GTS/GTS_Framework/release-gts-2021-03_GCCLinux_x64RHEL6_SWRast_b45:$PATH`
 
-`#source $GTS/GTS_Framework/release-gts-2017-03_GCCLinux_x64RHEL6_SWRast_b49/setup.sh`
+`#source $GTS/GTS_Framework/release-gts-2021-03_GCCLinux_x64RHEL6_SWRast_b45/setup.sh`
 
 ------------------------------------------------------------------------- 
 
