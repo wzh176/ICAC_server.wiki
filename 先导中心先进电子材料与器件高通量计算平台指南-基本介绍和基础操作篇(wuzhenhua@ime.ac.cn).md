@@ -215,7 +215,7 @@ _下载地址：链接: https://pan.baidu.com/s/1drbKeE 密码: naf6_
 其中，第一行是固定的，表示使用/bin/sh来执行脚本。其余的说明如下
 申请资源（例如节点，运行时间等）的选项名为小写的字母‘L’，不是大写字母‘I’。
 作业开始运行时间的格式为CCYYMMDDHHMM.SS，为了方便，可以直接写HHMM的部分，这样默认的日期就是当前日期。
-总共的节点数为 208，申请时请合理设置并行规模。建议使用pbsnodes命令查看剩余资源数量，在确定申请 CPU 核心数量之前，请确认你的程序是否真的需要这些计算资源。如果程序的并行程度不高，申请过多的 CPU 核心数会造成资源的浪费（多数 CPU 占用率会较低），并且会影响他人使用。在这里我们建议申请的节点数为 1（目前的 MATLAB 不支持跨节点运行），CPU 核心数不超过 8。
+总共的核心数为 180，申请时请合理设置并行规模。建议使用pbsnodes命令查看剩余资源数量，在确定申请 CPU 核心数量之前，请确认你的程序是否真的需要这些计算资源。如果程序的并行程度不高，申请过多的 CPU 核心数会造成资源的浪费（多数 CPU 占用率会较低），并且会影响他人使用。在这里我们建议申请的节点数为 1（目前的 MATLAB 不支持跨节点运行），CPU 核心数不超过 8。
 当前有4个队列，low，high，middle，batch，默认提交到 batch 队列中。
 以上的所有#PBS属性均可以不设置，当缺少某属性时，系统将使用默认值。
 通常使用如下简化设置，以并行程序为例
@@ -248,9 +248,9 @@ _下载地址：链接: https://pan.baidu.com/s/1drbKeE 密码: naf6_
 
 `!!! settings for matlab`
 
-`export PATH=/usr/local/MATLAB/R2011b/bin:$PATH`
+`export PATH=/home/PUB/MATLAB/R2011b/bin:$PATH`
 
-`export PATH=/usr/local/MATLAB/R2016b/bin:$PATH`
+`export PATH=/home/PUB/MATLAB/R2016b/bin:$PATH`
 
 `alias m11run='matlab11 -nodesktop -nosplash -r'`
 
@@ -282,16 +282,17 @@ _下载地址：链接: https://pan.baidu.com/s/1drbKeE 密码: naf6_
 
 ## 常用软件使用（二） VASP
 VASP是一款在学术界和工业界应用非常广泛且成熟的商业软件。如何正确高效使用VASP需要系统学习，这里只对针服务器上VASP的使用方法做一简单说明。我们将在另外的地方对VASP计算电子结构、有效质量、迁移率、功函数、应力、熔点等方面的应用进行介绍和实例演示.
-目前服务器已安装VASP 5.3.3. 同样,在使用前需进行环境变量设置： 用文本编辑器编辑个人目录中.bashrc，将如下代码加入该文件.
+目前服务器已安装VASP 6.X.X. 其中 VASP6.1.1已集成VTST和wannier2.1.0并编译安装; VASP6.2.1 VASP6.3.0已集成wannier2.1.0编译安装 同样,在使用前需进行环境变量设置： 用文本编辑器编辑个人目录中.bashrc，将如下代码加入该文件.
 
 -------------------------------------------------------------------------
 
-  `!!! settings for vasp5.3.3 and vasp5.4.1`
+  `!!! settings for vasp6.1.1 and vasp6.2.1 and vasp6.3.0, users should ONLY uncomment one line of selected version in the following, otherwise the last line would make sense`
 
-  `export PATH=/usr/local/vasp5.3.3:$PATH`
+  `!!! export PATH=/home/PUB/vasp6.1.1/vasp.6.1.1/bin:$PATH`
 
-  `export PATH=/usr/local/vasp5.4.1:$PATH`
+  `!!! export PATH=/home/PUB/vasp6.2.1/vasp.6.2.1/bin:$PATH`
 
+  `export PATH=/home/PUB/vasp6.2.1/vasp.6.2.1/bin:$PATH`
 -------------------------------------------------------------------------
 
 调试时，可在输入文件目录下端直接输入 `vasp` 使用vasp5.4.1计算。如需使用vasp5.3.3版本则使用`vasp5.3`命令
