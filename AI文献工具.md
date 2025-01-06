@@ -1,14 +1,14 @@
 # Research Guides: AI-Based Literature Review Tools: Home
 
-**URL Source:** [https://tamu.libguides.com/c.php?g=1289555](https://tamu.libguides.com/c.php?g=1289555)
+
 
 ---
 
 ## **免责声明:**
 
-* 本指南仅供信息参考。建议您独立评估这些工具及其使用方法。
-
----
+* 本指南转载以下网页
+**URL Source:** [https://tamu.libguides.com/c.php?g=1289555](https://tamu.libguides.com/c.php?g=1289555)
+仅供信息参考。建议您独立评估这些工具及其使用方法。
 
 ## **更新:**
 
